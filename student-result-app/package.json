@@ -1,0 +1,19 @@
+{
+  "name": "student-result-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "json-server": "0.17.4",
+    "vite": "^8.4.1"
+  },
+  "scripts": {
+    "start": "vite --config vite.config.mjs",
+    "build": "vite build --config vite.config.mjs",
+    "server": "json-server --watch db.json --port 3001"
+  }
+}
